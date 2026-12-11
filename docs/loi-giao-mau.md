@@ -1,0 +1,1 @@
+Hãy triển khai mục Tổng quan trong ứng dụng đặt phòng ở thư mục hiện tại. Đọc AGENTS.md, docs/design/README.md và docs/handoff.md để nắm yêu cầu, tự kiểm tra kết quả theo tài liệu, rồi báo ngắn gọn phần đã làm, kết quả kiểm tra và giả định phải tự quyết.
